@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Иркутск — гид для путешественников</title>
+  <meta name="description" content="Путеводитель по Иркутску: что посмотреть, где находится и как провести один, два или три дня. Центр, деревянный город и Байкал.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="guide" id="top">
+    <a class="skip" href="#routes">К маршрутам</a>
+
+    <header class="hero">
+      <img class="hero-img" src="image/hero.jpg" alt="Набережная Ангары в Иркутске: широкая река и прогулочная дорожка">
+      <div class="hero-shade"></div>
+      <div class="topbar">
+        <a class="brand" href="#top">Иркутск</a>
+        <nav class="nav" aria-label="Разделы гида">
+          <a href="#routes">Маршруты</a>
+          <a href="#places">Места</a>
+          <a href="#tips">Советы</a>
+        </nav>
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow">Путеводитель для туристов</p>
+        <h1>Город на Ангаре, ворота Байкала</h1>
+        <p class="hero-lead">Деревянные кварталы, два старых храма у реки и день у самого глубокого озера. Ниже — что смотреть, где это стоит и сколько времени закладывать.</p>
+        <a class="btn" href="#routes">Составить маршрут</a>
+      </div>
+    </header>
+
+    <section class="facts" aria-label="Коротко о городе">
+      <ul>
+        <li><span>1661</span><small>год острога Якова Похабова</small></li>
+        <li><span>Ангара</span><small>единственная река из Байкала</small></li>
+        <li><span>+5 ч</span><small>к московскому времени, UTC+8</small></li>
+        <li><span>1–3 дня</span><small>на центр и берег озера</small></li>
+      </ul>
+    </section>
+
+    <section class="intro">
+      <div class="wrap intro-grid">
+        <div>
+          <hr class="rule">
+          <h2 class="section-title">С чего начать</h2>
+        </div>
+        <p class="lede">Исторический центр компактный: Спасская церковь, Богоявленский собор, Нижняя набережная и 130-й квартал складываются в одну пешую петлю. Дома декабристов — следующий квартал. Ледокол и Байкал уже с дорогой, их не вклинивают между храмами.</p>
+      </div>
+    </section>
+
+    <section class="routes" id="routes">
+      <div class="wrap">
+        <h2 class="section-title">Три готовых дня</h2>
+        <div class="route-grid">
+          <article class="route">
+            <p class="route-no">01</p>
+            <h3>Один день в центре</h3>
+            <p>Пешая петля без такси. Начинайте утром от Спасской, заканчивайте ужином в 130-м квартале, когда дома подсвечивают.</p>
+            <ol>
+              <li>Спасская церковь, ул. Сухэ-Батора, 2</li>
+              <li>Богоявленский собор на углу набережной</li>
+              <li>Нижняя набережная Ангары</li>
+              <li>130-й квартал, ул. 3 Июля</li>
+            </ol>
+            <p class="meta">4–6 часов · всё пешком</p>
+          </article>
+          <article class="route">
+            <p class="route-no">02</p>
+            <h3>Второй день: дома и ледокол</h3>
+            <p>Утром — две усадьбы декабристов, между ними минут десять. После обеда выезжайте из центра: ледокол стоит у водохранилища, не на набережной.</p>
+            <ol>
+              <li>Дом Волконских, пер. Волконского, 10</li>
+              <li>Дом Трубецких, ул. Дзержинского, 64</li>
+              <li>Ледокол «Ангара», пр. Маршала Жукова, 36А/1</li>
+              <li>По желанию Казанская церковь, ул. Баррикад, 34</li>
+            </ol>
+            <p class="meta">Весь день · музеи часто закрыты в понедельник</p>
+          </article>
+          <article class="route">
+            <p class="route-no">03</p>
+            <h3>Третий день: Байкал</h3>
+            <p>Выезд утром по Байкальскому тракту. «Тальцы» по пути, Листвянка — у истока Ангары. Кругобайкальскую железную дорогу в этот же день не ставьте: это отдельная поездка из Слюдянки или с порта Байкал.</p>
+            <ol>
+              <li>Музей «Тальцы», 47-й км тракта</li>
+              <li>Листвянка: Шаман-камень и берег</li>
+              <li>Байкальский музей, если останутся силы</li>
+            </ol>
+            <p class="meta">7–10 часов с дорогой · около 65 км в одну сторону</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="places" id="places">
+      <div class="wrap">
+        <div class="places-head">
+          <div>
+            <p class="kicker">Восемь остановок</p>
+            <h2 class="section-title">Где находится и зачем идти</h2>
+          </div>
+          <div class="chips" role="radiogroup" aria-label="Какие места показать">
+            <label class="chip"><input type="radio" name="kind" id="filter-all" checked> Все</label>
+            <label class="chip"><input type="radio" name="kind" id="filter-center"> Центр</label>
+            <label class="chip"><input type="radio" name="kind" id="filter-museum"> Музеи</label>
+            <label class="chip"><input type="radio" name="kind" id="filter-baikal"> Байкал</label>
+          </div>
+        </div>
+
+        <div class="place-list">
+          <article class="place" id="spasskaya" data-kind="center">
+            <figure class="place-photo">
+              <img src="image/spasskaya.jpg" alt="Белая Спасская церковь с высокой колокольней и зелёными куполами" loading="lazy">
+            </figure>
+            <div>
+              <p class="place-no">01</p>
+              <p class="kicker">Центр · обязательно</p>
+              <h3>Спасская церковь</h3>
+              <p class="lead">Старейшее сохранившееся каменное здание Иркутска, 1706–1710 годы. Белый храм с зелёными куполами, высокой колокольней и фресками на фасаде.</p>
+              <p>Утром фасад ещё не в тени деревьев целиком и людей мало — удобно рассмотреть резьбу и роспись. Это действующий храм, не смотровая площадка.</p>
+              <dl class="facts-list">
+                <div><dt>Где</dt><dd>ул. Сухэ-Батора, 2. Две минуты до набережной и собора. <a class="map-link" href="https://yandex.ru/maps/?text=Иркутск%2C%20улица%20Сухэ-Батора%2C%202" target="_blank" rel="noopener">На карте</a></dd></div>
+                <div><dt>Время</dt><dd>20–40 минут снаружи</dd></div>
+                <div><dt>Вход</dt><dd>Территория свободная. В храме — закрытые плечи, без громких разговоров</dd></div>
+              </dl>
+              <p class="tip"><strong>Совет.</strong> Не откладывайте собор на другой день: он стоит на соседнем углу.</p>
+            </div>
+          </article>
+
+          <article class="place" id="sobor" data-kind="center">
+            <figure class="place-photo">
+              <img src="image/sobor.jpg" alt="Богоявленский собор: бело-розовые стены, золотые купола и расписанная колокольня" loading="lazy">
+            </figure>
+            <div>
+              <p class="place-no">02</p>
+              <p class="kicker">Центр · обязательно</p>
+              <h3>Богоявленский собор</h3>
+              <p class="lead">Второй каменный храм города, 1718–1746. Сибирское барокко: бело-розовые стены, золотые купола и росписи на ярусах колокольни.</p>
+              <p>Стоит там, где Нижняя набережная встречается с улицей Сухэ-Батора. Рядом площадь Графа Сперанского и сквер Кирова — удобная точка, чтобы выйти к реке.</p>
+              <dl class="facts-list">
+                <div><dt>Где</dt><dd>Нижняя набережная, 2 / ул. Сухэ-Батора, 1А. <a class="map-link" href="https://yandex.ru/maps/?text=Иркутск%2C%20Богоявленский%20собор" target="_blank" rel="noopener">На карте</a></dd></div>
+                <div><dt>Время</dt><dd>30–40 минут</dd></div>
+                <div><dt>Вход</dt><dd>Бесплатно, когда храм открыт. Перед службой лучше не заходить толпой</dd></div>
+              </dl>
+              <p class="tip"><strong>Совет.</strong> Купола лучше читаются с набережной, чуть ниже по течению, а не вплотную к ограде.</p>
+            </div>
+          </article>
+
+          <article class="place" id="naberezhnaya" data-kind="center">
+            <figure class="place-photo">
+              <img src="image/naberezhnaya.jpg" alt="Нижняя набережная Ангары вечером: плиты у воды и низкое солнце" loading="lazy">
+            </figure>
+            <div>
+              <p class="place-no">03</p>
+              <p class="kicker">Центр · прогулка</p>
+              <h3>Нижняя набережная</h3>
+              <p class="lead">Двухъярусная набережная: верх вдоль улицы, низ у самой воды, где машин не слышно. Ангара здесь уже вышла из Байкала — река одна такая.</p>
+              <p>По пути встречаются Московские ворота 1811–1813 годов, старейшая триумфальная арка Сибири, и памятник Александру III: его вернули на набережную в 2003 году. Противоположный берег промышленный, зато закат по воде честный.</p>
+              <dl class="facts-list">
+                <div><dt>Где</dt><dd>Нижняя набережная Ангары, от собора в сторону центра. <a class="map-link" href="https://yandex.ru/maps/?text=Иркутск%2C%20Нижняя%20набережная%20Ангары" target="_blank" rel="noopener">На карте</a></dd></div>
+                <div><dt>Время</dt><dd>40–90 минут пешком</dd></div>
+                <div><dt>Вход</dt><dd>Свободный, круглосуточно</dd></div>
+              </dl>
+              <p class="tip"><strong>Совет.</strong> Закат смотрите с нижнего яруса. Зимой здесь ветрено даже если в квартале казалось терпимо.</p>
+            </div>
+          </article>
+
+          <article class="place" id="kvartal" data-kind="center">
+            <figure class="place-photo">
+              <img src="image/kvartal.jpg" alt="Деревянный дом 130-го квартала: сруб, наличники и зелёная крыша" loading="lazy">
+            </figure>
+            <div>
+              <p class="place-no">04</p>
+              <p class="kicker">Центр · вечер</p>
+              <h3>130-й квартал</h3>
+              <p class="lead">Иркутская слобода — восстановленный купеческий квартал к 350-летию города. Деревянные дома, наличники, кафе и сувениры. Это улица, а не музей за стеклом.</p>
+              <p>Днём здесь тише и лучше видны фасады. После шести включают свет и садятся ужинать. Если останется час, дойдите до Кружевного дома Шастина — ул. Фридриха Энгельса, 21: резной особняк уже не в самом квартале.</p>
+              <dl class="facts-list">
+                <div><dt>Где</dt><dd>ул. 3 Июля, между Седова, Кожова и Байкальской. <a class="map-link" href="https://yandex.ru/maps/?text=Иркутск%2C%20130%20квартал" target="_blank" rel="noopener">На карте</a></dd></div>
+                <div><dt>Время</dt><dd>1–2 часа</dd></div>
+                <div><dt>Вход</dt><dd>Свободный. Платите только в кафе и лавках</dd></div>
+              </dl>
+              <p class="tip"><strong>Совет.</strong> Утром — резные фасады без толпы. Вечером — ужин, не наоборот, если хотите и то и другое без спешки.</p>
+            </div>
+          </article>
+
+          <article class="place" id="dekabristy" data-kind="museum">
+            <figure class="place-photo">
+              <img src="image/dekabristy.jpg" alt="Деревянный дом Волконских: серый сруб, белые наличники и палисадник" loading="lazy">
+            </figure>
+            <div>
+              <p class="place-no">05</p>
+              <p class="kicker">Музей · два адреса</p>
+              <h3>Дома декабристов</h3>
+              <p class="lead">После восстания 1825 года многие декабристы жили в Иркутске. В доме на переулке Волконского, 10, с 1845 года была Мария Волконская. Вторая усадьба — Трубецких.</p>
+              <p>Внутри быт ссылки, не парадные залы: комнаты, письма, вещи. Между домами около десяти минут пешком, оба берите в один заход.</p>
+              <dl class="facts-list">
+                <div><dt>Где</dt><dd>пер. Волконского, 10 и ул. Дзержинского, 64. <a class="map-link" href="https://yandex.ru/maps/?text=Иркутск%2C%20переулок%20Волконского%2C%2010" target="_blank" rel="noopener">На карте</a></dd></div>
+                <div><dt>Время</dt><dd>1,5–2 часа на оба дома</dd></div>
+                <div><dt>Вход</dt><dd>Платный. Обычно около 10:00–18:00, выходной часто понедельник. Летом по четвергам бывают длиннее — сверьте перед визитом</dd></div>
+              </dl>
+              <p class="tip"><strong>Совет.</strong> По дороге смотрите соседние деревянные особняки: они не все музеи, но это и есть старый Иркутск.</p>
+            </div>
+          </article>
+
+          <article class="place" id="ledokol" data-kind="museum">
+            <figure class="place-photo">
+              <img src="image/ledokol.jpg" alt="Ледокол «Ангара» у берега: тёмный корпус и белые трубы на фоне города" loading="lazy">
+            </figure>
+            <div>
+              <p class="place-no">06</p>
+              <p class="kicker">Музей · нужен транспорт</p>
+              <h3>Ледокол «Ангара»</h3>
+              <p class="lead">Один из старейших сохранившихся ледоколов. Построен в 1899 году на верфи Армстронга в Англии и с начала XX века работал на Байкале: возил людей и грузы, пока не проложили Кругобайкальскую дорогу.</p>
+              <p>Сейчас это музей. Важная деталь для маршрута: судно стоит не в пешей зоне центра, а у Иркутского водохранилища, на проспекте Маршала Жукова.</p>
+              <dl class="facts-list">
+                <div><dt>Где</dt><dd>пр. Маршала Жукова, 36А/1. Из центра 15–25 минут на такси или автобусе. <a class="map-link" href="https://yandex.ru/maps/?text=Иркутск%2C%20ледокол%20Ангара" target="_blank" rel="noopener">На карте</a></dd></div>
+                <div><dt>Время</dt><dd>Около часа плюс дорога</dd></div>
+                <div><dt>Вход</dt><dd>Платный. Обычно вторник–воскресенье, летом часы длиннее. Понедельник часто выходной</dd></div>
+              </dl>
+              <p class="tip"><strong>Совет.</strong> Не вставляйте ледокол между Спасской и 130-м кварталом: туда и обратно съедите полдня на дорогу.</p>
+            </div>
+          </article>
+
+          <article class="place" id="taltsy" data-kind="baikal">
+            <figure class="place-photo">
+              <img src="image/taltsy.jpg" alt="Зимние деревянные избы и частокол музея «Тальцы»" loading="lazy">
+            </figure>
+            <div>
+              <p class="place-no">07</p>
+              <p class="kicker">По дороге на Байкал</p>
+              <h3>Музей «Тальцы»</h3>
+              <p class="lead">Архитектурно-этнографический музей под открытым небом на 47-м километре Байкальского тракта. Сюда свезли постройки Приангарья: крестьянские усадьбы, башню Илимского острога, школу, дворы.</p>
+              <p>Летом территория просторная — трава, сосны, река рядом. Зимой часть площадок может быть закрыта, но деревянный город в снегу как раз хорошо читается. На фото — зимний вид.</p>
+              <dl class="facts-list">
+                <div><dt>Где</dt><dd>47-й км Байкальского тракта, по пути в Листвянку. <a class="map-link" href="https://yandex.ru/maps/?text=музей%20Тальцы%20Иркутская%20область" target="_blank" rel="noopener">На карте</a></dd></div>
+                <div><dt>Время</dt><dd>1,5–2 часа. Не отдельный день, а остановка по дороге</dd></div>
+                <div><dt>Вход</dt><dd>Платный, обычно с 10:00. Зимой режим короче — уточняйте</dd></div>
+              </dl>
+              <p class="tip"><strong>Совет.</strong> Маршрутки на Листвянку проходят мимо. Скажите водителю, где сойти: остановку могут не объявить. Обувь — не для паркета, дорожки грунтовые.</p>
+            </div>
+          </article>
+
+          <article class="place" id="baikal" data-kind="baikal">
+            <figure class="place-photo">
+              <img src="image/baikal.jpg" alt="Байкал у Листвянки: синяя вода, лесистые склоны и горы на горизонте" loading="lazy">
+            </figure>
+            <div>
+              <p class="place-no">08</p>
+              <p class="kicker">Байкал · целый день</p>
+              <h3>Листвянка и Байкал</h3>
+              <p class="lead">Посёлок там, где Ангара вытекает из озера. Около 65 километров от Иркутска по Байкальскому тракту — час с небольшим. Вода у берега очень прозрачная, напротив — горы.</p>
+              <p>Смотрят Шаман-камень у истока, берег и Байкальский музей с аквариумами нерп. Летом купаются у кромки, вода холодная. Зимой на лёд выходят только с проводниками: торосы и трещины не для одиночной прогулки. Устойчивый лёд обычно в феврале–марте, и то не «просто так вышел».</p>
+              <dl class="facts-list">
+                <div><dt>Где</dt><dd>Листвянка, Байкальский тракт. Маршрутки с автовокзала или такси. <a class="map-link" href="https://yandex.ru/maps/?text=Листвянка%20Иркутская%20область" target="_blank" rel="noopener">На карте</a></dd></div>
+                <div><dt>Время</dt><dd>Целый день вместе с «Тальцами»</dd></div>
+                <div><dt>Вход</dt><dd>Берег свободный. Музей и катера — по билетам</dd></div>
+              </dl>
+              <p class="tip"><strong>Совет.</strong> Копчёного омуля берите там, где его держат в холоде, а не с открытого лотка на солнце.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="tips" id="tips">
+      <div class="wrap">
+        <p class="kicker">Перед поездкой</p>
+        <h2 class="section-title">Чтобы день не развалился</h2>
+        <div class="tip-grid">
+          <article>
+            <h3>Как добраться в город</h3>
+            <p>Аэропорт Иркутск примерно в 8 км от центра. Вокзал Иркутск-Пассажирский — остановка Транссиба, до исторического центра от него недалеко. Внутри центра почти всё из первого маршрута — пешком.</p>
+          </article>
+          <article>
+            <h3>Когда ехать</h3>
+            <p>Июль–сентябрь — вода, зелень и «Тальцы» в полный рост. Февраль–март — байкальский лёд, только организованно. Зимой в городе −20…−30 °C обычное дело: тёплый слой важнее сувенира.</p>
+          </article>
+          <article>
+            <h3>Музеи и понедельники</h3>
+            <p>Часы и цены меняются. Дома декабристов и ледокол часто закрыты в понедельник. Перед визитом посмотрите объявление на этот сезон, а не прошлогодний блог.</p>
+          </article>
+          <article>
+            <h3>Карты в центре</h3>
+            <p>У односторонних улиц исторического центра Яндекс Карты и 2ГИС спокойнее, чем навёрстывать маршрут наугад. На Байкал закладывайте запас: пробка на тракте в выходной съедает час.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="wrap">
+        <p>Иркутск. Путеводитель для самостоятельной прогулки. Не заменяет билет и сегодняшнее расписание музея.</p>
+        <p>Фотографии — Wikimedia Commons. Лицензии: <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ru" target="_blank" rel="noopener">CC BY-SA 4.0</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.ru" target="_blank" rel="noopener">CC BY 4.0</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.ru" target="_blank" rel="noopener">CC BY-SA 3.0</a> и общественное достояние.</p>
+        <ul class="credits">
+          <li>Набережная, обложка — <a href="https://commons.wikimedia.org/wiki/File:Angara_River_in_Irkutsk_(September_2025)_-_0_7.jpg" target="_blank" rel="noopener">Вячеслав Бухаров</a>, CC BY-SA 4.0</li>
+          <li>130-й квартал — <a href="https://commons.wikimedia.org/wiki/File:%D0%98%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA._130-%D0%B9_%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B0%D0%BB_15.JPG" target="_blank" rel="noopener">Fanzuga</a>, общественное достояние</li>
+          <li>Набережная вечером — <a href="https://commons.wikimedia.org/wiki/File:Irkutsk,_Angara_River_Embankment_2,_Russia.jpg" target="_blank" rel="noopener">Вячеслав Аргенберг</a>, CC BY 4.0</li>
+          <li>Спасская церковь — <a href="https://commons.wikimedia.org/wiki/File:%D0%98%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA,_%D0%A1%D0%BF%D0%B0%D1%81%D1%81%D0%BA%D0%B0%D1%8F_%D1%86%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D1%8C.jpg" target="_blank" rel="noopener">SAKRI</a>, CC BY-SA 3.0</li>
+          <li>Богоявленский собор — <a href="https://commons.wikimedia.org/wiki/File:%D0%98%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA._%D0%91%D0%BE%D0%B3%D0%BE%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_1.JPG" target="_blank" rel="noopener">Fanzuga</a>, общественное достояние</li>
+          <li>Дом Волконских — <a href="https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D0%B8%D1%81%D1%82%D0%B0_%D0%92%D0%BE%D0%BB%D0%BA%D0%BE%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE._%D0%98%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA.jpg" target="_blank" rel="noopener">AlPot</a>, CC BY-SA 4.0</li>
+          <li>Ледокол «Ангара» — <a href="https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B5%D0%B4%D0%BE%D0%BA%D0%BE%D0%BB_%22%D0%90%D0%BD%D0%B3%D0%B0%D1%80%D0%B0%22,_%D0%98%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA.jpg" target="_blank" rel="noopener">SAKRI</a>, CC BY-SA 4.0</li>
+          <li>«Тальцы» — <a href="https://commons.wikimedia.org/wiki/File:%D0%90%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%BD%D0%BE-%D1%8D%D1%82%D0%BD%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%C2%AB%D0%A2%D0%B0%D0%BB%D1%8C%D1%86%D1%8B%C2%BB,_%D0%98%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA.jpg" target="_blank" rel="noopener">Masha Linnik</a>, CC BY-SA 4.0</li>
+          <li>Листвянка — <a href="https://commons.wikimedia.org/wiki/File:Near_Listvyanka_and_Lake_Baikal_12.JPG" target="_blank" rel="noopener">Thomas D. Fischer</a>, CC BY-SA 4.0</li>
+        </ul>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
